@@ -61,28 +61,28 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SETUP-01 | — | Pending |
-| SETUP-02 | — | Pending |
-| SETUP-03 | — | Pending |
-| CORE-05 | — | Pending |
-| GUI-01 | — | Pending |
-| GUI-02 | — | Pending |
-| CORE-01 | — | Pending |
-| GUI-03 | — | Pending |
-| UPLOAD-01 | — | Pending |
-| UPLOAD-02 | — | Pending |
-| UPLOAD-03 | — | Pending |
-| UPLOAD-04 | — | Pending |
-| GUI-04 | — | Pending |
-| CORE-02 | — | Pending |
-| CORE-03 | — | Pending |
-| CORE-04 | — | Pending |
+| CORE-05 | Phase 1 | Pending |
+| SETUP-01 | Phase 1 | Pending |
+| SETUP-02 | Phase 1 | Pending |
+| UPLOAD-01 | Phase 2 | Pending |
+| UPLOAD-02 | Phase 2 | Pending |
+| UPLOAD-03 | Phase 2 | Pending |
+| UPLOAD-04 | Phase 2 | Pending |
+| SETUP-03 | Phase 3 | Pending |
+| GUI-01 | Phase 3 | Pending |
+| GUI-02 | Phase 3 | Pending |
+| CORE-01 | Phase 4 | Pending |
+| GUI-03 | Phase 4 | Pending |
+| GUI-04 | Phase 4 | Pending |
+| CORE-02 | Phase 5 | Pending |
+| CORE-03 | Phase 5 | Pending |
+| CORE-04 | Phase 5 | Pending |
 
 **Coverage:**
 - v1 requirements: 16 total
-- Mapped to phases: 0 (roadmap pending)
-- Unmapped: 16 ⚠️
+- Mapped to phases: 16 ✓
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-05-30*
-*Last updated: 2026-05-30 after initial definition*
+*Last updated: 2026-05-30 after roadmap creation — traceability complete*
